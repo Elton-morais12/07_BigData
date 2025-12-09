@@ -12,23 +12,23 @@
 # print(notas)
 
 
-livros = {}
-lista_cadastro = []
+# livros = {}
+# lista_cadastro = []
 
-# Cadastro em Dicionáros
-for i in range(3):
-    titulo = input('informe o titulo: ')
-    autor = input('informe o Autor: ')
-    ano = int(input('Informe o ano:'))
-    genero = input('Informe o genero: ')
+# # Cadastro em Dicionáros
+# for i in range(3):
+#     titulo = input('informe o titulo: ')
+#     autor = input('informe o Autor: ')
+#     ano = int(input('Informe o ano:'))
+#     genero = input('Informe o genero: ')
 
-    livros = {
-        'Titulo': titulo,
-        'Autor': autor,
-        'Ano' : ano,
-        'Gênero' : genero
+#     livros = {
+#         'Titulo': titulo,
+#         'Autor': autor,
+#         'Ano' : ano,
+#         'Gênero' : genero
         
-    }
+#     }
 
-    lista_cadastro.append(livros)
-    print(f'Livro {i+1} cadastro ')
+#     lista_cadastro.append(livros)
+#     print(f'Livro {i+1} cadastro ')
